@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- SEO -->
+  <meta charset="UTF-8">
+  <title>G’s Fun & Magical World | Kids Landing Page</title>
+  <meta name="description" content="Welcome to G’s fun and magical world! A colourful, animated and child-friendly landing page designed for an 8 year old girl.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --pink: #ff8ccf;
+      --purple: #8f7cff;
+      --yellow: #ffe066;
+      --blue: #6ecbff;
+      --bg: #fff7fc;
+      --text: #333;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+      background: linear-gradient(135deg, var(--bg), #f0f7ff);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* 🌈 Animated Header */
+    header {
+      background: linear-gradient(
+        270deg,
+        var(--pink),
+        var(--purple),
+        var(--blue)
+      );
+      background-size: 600% 600%;
+      animation: gradientFlow 12s ease infinite;
+      color: white;
+      padding: 3.2rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header h1 {
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      margin: 0;
+      letter-spacing: 2px;
+      animation: floatText 4s ease-in-out infinite;
+    }
+
+    header p {
+      font-size: clamp(1.1rem, 3vw, 1.4rem);
+      margin-top: 0.8rem;
+      opacity: 0.95;
+    }
+
+    @keyframes floatText {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 3rem 1.2rem;
+    }
+
+    section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.2rem;
+    }
+
+    /* 🧁 Cards */
+    article {
+      background: white;
+      border-radius: 30px;
+      padding: 2.6rem 2rem;
+      text-align: center;
+      box-shadow: 0 14px 35px rgba(0,0,0,0.12);
+      animation: breathe 6s ease-in-out infinite;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    article:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 22px 45px rgba(0,0,0,0.18);
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.015); }
+    }
+
+    article h2 {
+      color: var(--purple);
+      font-size: 1.6rem;
+      margin-bottom: 0.8rem;
+    }
+
+    article p {
+      font-size: 1.1rem;
+    }
+
+    /* ✨ Emoji float */
+    .emoji {
+      font-size: 3.4rem;
+      margin-bottom: 1rem;
+      animation: emojiFloat 3.5s ease-in-out infinite;
+    }
+
+    @keyframes emojiFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+
+    /* 🌟 Buttons */
+    .cta {
+      display: inline-block;
+      margin-top: 1.6rem;
+      padding: 1.1rem 2.2rem;
+      font-size: 1.1rem;
+      border-radius: 50px;
+      background: linear-gradient(90deg, var(--yellow), var(--blue));
+      color: #333;
+      font-weight: bold;
+      text-decoration: none;
+      min-width: 200px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      animation: pulse 3s ease-in-out infinite;
+    }
+
+    .cta:hover {
+      transform: scale(1.08);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .cta:active {
+      transform: scale(0.96);
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 rgba(0,0,0,0); }
+      50% { box-shadow: 0 0 18px rgba(255,224,102,0.6); }
+    }
+
+    /* ✨ Floating sparkles */
+    .sparkle {
+      position: absolute;
+      font-size: 1.2rem;
+      opacity: 0.8;
+      animation: sparkleFloat 8s linear infinite;
+    }
+
+    @keyframes sparkleFloat {
+      0% { transform: translateY(100vh); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translateY(-120vh); opacity: 0; }
+    }
+
+    footer {
+      background: white;
+      text-align: center;
+      padding: 2.2rem 1rem;
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    footer strong {
+      color: var(--pink);
+    }
+
+    /* ♿ Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌟 Welcome to G’s World 🌟</h1>
+  <p>A happy, creative place full of fun and imagination</p>
+
+  <!-- sparkles -->
+  <span class="sparkle" style="left:10%">✨</span>
+  <span class="sparkle" style="left:30%; animation-delay:2s;">⭐</span>
+  <span class="sparkle" style="left:55%; animation-delay:4s;">✨</span>
+  <span class="sparkle" style="left:75%; animation-delay:1s;">💫</span>
+</header>
+
+<main>
+  <section>
+    <article>
+      <div class="emoji">🦄</div>
+      <h2>About G</h2>
+      <p>
+        G is kind, curious, and full of imagination.  
+        Every day is a magical adventure!
+      </p>
+    </article>
+
+    <article>
+      <div class="emoji">🎨</div>
+      <h2>Things G Loves</h2>
+      <p>
+        Drawing, colouring, stories, games,  
+        dancing, and discovering fun things.
+      </p>
+      <a class="cta" href="#">Let’s Explore</a>
+    </article>
+
+    <article>
+      <div class="emoji">🚀</div>
+      <h2>Big Dreams</h2>
+      <p>
+        You can be anything you dream of —  
+        artist, explorer, scientist, superhero!
+      </p>
+      <a class="cta" href="#">Dream Big</a>
+    </article>
+  </section>
+</main>
+
+<footer>
+  Made with 💖 for <strong>G</strong><br>
+  Keep smiling, learning, and shining ✨
+</footer>
+
+</body>
+</html>
