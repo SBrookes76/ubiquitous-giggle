@@ -23,6 +23,9 @@
     }
 
     body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
       margin: 0;
       font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
       background: linear-gradient(135deg, var(--bg), #f0f7ff);
@@ -73,8 +76,10 @@
     }
 
     main {
+      flex: 1;
+      width: 100%;
       max-width: 1200px;
-      margin: auto;
+      margin: 0 auto;
       padding: 3rem 1.2rem;
     }
 
